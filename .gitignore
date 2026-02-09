@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Machine Learning Models & Checkpoints
+*.pth
+*.pt
+*.h5
+*.pkl
+*.pickle
+*.joblib
+*.pb
+*.model
+models/checkpoints/
+models/cache/
+
+# Large Data Files
+*.arrow
+*.feather
+*.parquet
+data/raw/huggingface/
+*.csv
+*.tsv
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Environment variables
+.env
+.env.local
+
+# Node (if applicable)
+node_modules/
+package-lock.json
+
+# R
+.Rhistory
+.RData
+
+# Misc
+.cache/
+*.cache
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE workspace settings
+.vscode/settings.json
+.vscode/launch.json
